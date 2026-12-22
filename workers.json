@@ -1,0 +1,7 @@
+{
+  "version": "1",
+  "environment": "prod",
+  "baseURL": "https://app.notion.com",
+  "workspaceId": "29a357b3-be76-47d2-af9a-11814ecb0ae2",
+  "workerId": "019fd5fc-1881-7e8d-acf5-603361576dba"
+}
